@@ -31,4 +31,4 @@ Python, pandas, scikit-learn, LightGBM, XGBoost, matplotlib, seaborn, SHAP
 How to Run
 Download the competition files from Kaggle
 Open the notebook in Google Colab
-Run the cells in order and upload the CSV files when asked
+Run the cells in order
