@@ -39,13 +39,13 @@ Run the cells in order
 A 3-page dashboard built on the training data and the model's predictions for the test customers.
 
 ### Overview
-![Overview](overview.png)
+![Overview](Overview.png)
 
 ### Customer Analysis
-![Customer Analysis](customer_analysis.png)
+![Customer Analysis](Customer_Analysis.png)
 
 ### High Risk Customers
-![High Risk Customers](high_risk.png)
+![High Risk Customers](High_Risk_Customers.png)
 
 ## Key Insights
 - Germany has a much higher churn rate (43.6%) than Spain (15.9%) and France (15.2%).
