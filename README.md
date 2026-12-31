@@ -32,3 +32,23 @@ How to Run
 Download the competition files from Kaggle
 Open the notebook in Google Colab
 Run the cells in order
+
+
+## Power BI Dashboard
+
+A 3-page dashboard built on the training data and the model's predictions for the test customers.
+
+### Overview
+![Overview](overview.png)
+
+### Customer Analysis
+![Customer Analysis](customer_analysis.png)
+
+### High Risk Customers
+![High Risk Customers](high_risk.png)
+
+## Key Insights
+- Germany has a much higher churn rate (43.6%) than Spain (15.9%) and France (15.2%).
+- The 50s age group has the highest churn rate (74%).
+- Customers with 2 products churn the least (4%). Those with 3 or 4 products churn at over 90%, although these groups are small.
+- Out of 10,000 test customers, 1,195 are high risk (probability above 70%), 781 medium (40% to 70%) and 8,024 low.
