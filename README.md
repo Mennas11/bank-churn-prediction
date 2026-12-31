@@ -52,3 +52,5 @@ A 3-page dashboard built on the training data and the model's predictions for th
 - The 50s age group has the highest churn rate (74%).
 - Customers with 2 products churn the least (4%). Those with 3 or 4 products churn at over 90%, although these groups are small.
 - Out of 10,000 test customers, 1,195 are high risk (probability above 70%), 781 medium (40% to 70%) and 8,024 low.
+
+🔗 **Live app:** [https://your-app.streamlit.app](https://bank-churn-prediction-xpdwy9uib6vnz9bj69vjr9.streamlit.app/)
